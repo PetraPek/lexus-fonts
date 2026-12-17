@@ -1,13 +1,15 @@
 @font-face {
   font-family: 'Nobel';
-  src: url('NobelWGL-Regular.6fecae8e.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
+  src: url('https://cdn.jsdelivr.net/gh/PetraPek/lexus-fonts@main/NobelWGL-Regular.6fecae8e.woff2') format('woff2');
+  font-weight: 400; font-style: normal;
 }
-
 @font-face {
   font-family: 'Nobel';
-  src: url('NobelWGL-Bold.16cea03a.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
+  src: url('https://cdn.jsdelivr.net/gh/PetraPek/lexus-fonts@main/NobelWGL-Bold.16cea03a.woff2') format('woff2');
+  font-weight: 700; font-style: normal;
+}
+@font-face {
+  font-family: 'Nobel Bold';
+  src: url('https://cdn.jsdelivr.net/gh/PetraPek/lexus-fonts@main/NobelWGL-Bold.16cea03a.woff2') format('woff2');
+  font-weight: normal; font-style: normal;
 }
