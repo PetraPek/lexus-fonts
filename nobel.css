@@ -1,13 +1,13 @@
 @font-face {
   font-family: 'Nobel';
-  src: url('https://petrapek.github.io/lexus-fonts/Nobel-Regular.woff2') format('woff2');
+  src: url('https://petrapek.github.io/lexus-fonts/Nobel%20Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'Nobel';
-  src: url('https://petrapek.github.io/lexus-fonts/Nobel-Bold.woff2') format('woff2');
+  src: url('https://petrapek.github.io/lexus-fonts/Nobel%20Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
 }
